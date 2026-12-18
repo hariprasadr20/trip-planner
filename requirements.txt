@@ -1,0 +1,7 @@
+llama-index
+llama-index-llms-google-genai
+google-search-results==2.4.2
+python-dotenv
+markdown2
+pdfkit
+streamlit
